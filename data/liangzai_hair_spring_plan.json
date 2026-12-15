@@ -1,0 +1,465 @@
+{
+  "armature": "Armature",
+  "parent_head_bone": "cf_j_head",
+  "chains": [
+    {
+      "name": "Hair_ChestL",
+      "bones": [
+        "Hair_ChestL_01",
+        "Hair_ChestL_02",
+        "Hair_ChestL_03",
+        "Hair_ChestL_04",
+        "Hair_ChestL_end"
+      ],
+      "includesTerminal": true,
+      "stiffness": 0.55,
+      "gravityPower": 0.14,
+      "dragForce": 0.35,
+      "hitRadius": 0.022,
+      "colliderGroups": [
+        "Head",
+        "Neck",
+        "Spine",
+        "Chest",
+        "UpperArm_L",
+        "UpperArm_R"
+      ]
+    },
+    {
+      "name": "Hair_ChestR",
+      "bones": [
+        "Hair_ChestR_01",
+        "Hair_ChestR_02",
+        "Hair_ChestR_03",
+        "Hair_ChestR_04",
+        "Hair_ChestR_end"
+      ],
+      "includesTerminal": true,
+      "stiffness": 0.55,
+      "gravityPower": 0.14,
+      "dragForce": 0.35,
+      "hitRadius": 0.022,
+      "colliderGroups": [
+        "Head",
+        "Neck",
+        "Spine",
+        "Chest",
+        "UpperArm_L",
+        "UpperArm_R"
+      ]
+    },
+    {
+      "name": "Hair_BangL",
+      "bones": [
+        "Hair_BangL_01",
+        "Hair_BangL_02",
+        "Hair_BangL_end"
+      ],
+      "includesTerminal": true,
+      "stiffness": 0.8,
+      "gravityPower": 0.06,
+      "dragForce": 0.45,
+      "hitRadius": 0.015,
+      "colliderGroups": [
+        "Head",
+        "Neck",
+        "Spine",
+        "Chest",
+        "UpperArm_L",
+        "UpperArm_R"
+      ]
+    },
+    {
+      "name": "Hair_BangR",
+      "bones": [
+        "Hair_BangR_01",
+        "Hair_BangR_02",
+        "Hair_BangR_end"
+      ],
+      "includesTerminal": true,
+      "stiffness": 0.8,
+      "gravityPower": 0.06,
+      "dragForce": 0.45,
+      "hitRadius": 0.015,
+      "colliderGroups": [
+        "Head",
+        "Neck",
+        "Spine",
+        "Chest",
+        "UpperArm_L",
+        "UpperArm_R"
+      ]
+    },
+    {
+      "name": "Hair_SideL",
+      "bones": [
+        "Hair_SideL_01",
+        "Hair_SideL_02",
+        "Hair_SideL_03",
+        "Hair_SideL_04",
+        "Hair_SideL_05",
+        "Hair_SideL_end"
+      ],
+      "includesTerminal": true,
+      "stiffness": 0.5,
+      "gravityPower": 0.16,
+      "dragForce": 0.32,
+      "hitRadius": 0.028,
+      "colliderGroups": [
+        "Head",
+        "Neck",
+        "Spine",
+        "Chest",
+        "UpperArm_L",
+        "UpperArm_R"
+      ]
+    },
+    {
+      "name": "Hair_SideR",
+      "bones": [
+        "Hair_SideR_01",
+        "Hair_SideR_02",
+        "Hair_SideR_03",
+        "Hair_SideR_04",
+        "Hair_SideR_05",
+        "Hair_SideR_end"
+      ],
+      "includesTerminal": true,
+      "stiffness": 0.5,
+      "gravityPower": 0.16,
+      "dragForce": 0.32,
+      "hitRadius": 0.028,
+      "colliderGroups": [
+        "Head",
+        "Neck",
+        "Spine",
+        "Chest",
+        "UpperArm_L",
+        "UpperArm_R"
+      ]
+    },
+    {
+      "name": "Hair_BackL_In",
+      "bones": [
+        "Hair_BackL_In_01",
+        "Hair_BackL_In_02",
+        "Hair_BackL_In_03",
+        "Hair_BackL_In_04",
+        "Hair_BackL_In_05",
+        "Hair_BackL_In_06",
+        "Hair_BackL_In_end"
+      ],
+      "includesTerminal": true,
+      "stiffness": 0.44,
+      "gravityPower": 0.18,
+      "dragForce": 0.3,
+      "hitRadius": 0.032,
+      "colliderGroups": [
+        "Head",
+        "Neck",
+        "Spine",
+        "Chest",
+        "UpperArm_L",
+        "UpperArm_R"
+      ]
+    },
+    {
+      "name": "Hair_BackL_Mid",
+      "bones": [
+        "Hair_BackL_Mid_01",
+        "Hair_BackL_Mid_02",
+        "Hair_BackL_Mid_03",
+        "Hair_BackL_Mid_04",
+        "Hair_BackL_Mid_05",
+        "Hair_BackL_Mid_06",
+        "Hair_BackL_Mid_end"
+      ],
+      "includesTerminal": true,
+      "stiffness": 0.44,
+      "gravityPower": 0.18,
+      "dragForce": 0.3,
+      "hitRadius": 0.032,
+      "colliderGroups": [
+        "Head",
+        "Neck",
+        "Spine",
+        "Chest",
+        "UpperArm_L",
+        "UpperArm_R"
+      ]
+    },
+    {
+      "name": "Hair_BackL_Out",
+      "bones": [
+        "Hair_BackL_Out_01",
+        "Hair_BackL_Out_02",
+        "Hair_BackL_Out_03",
+        "Hair_BackL_Out_04",
+        "Hair_BackL_Out_05",
+        "Hair_BackL_Out_06",
+        "Hair_BackL_Out_end"
+      ],
+      "includesTerminal": true,
+      "stiffness": 0.48,
+      "gravityPower": 0.18,
+      "dragForce": 0.3,
+      "hitRadius": 0.032,
+      "colliderGroups": [
+        "Head",
+        "Neck",
+        "Spine",
+        "Chest",
+        "UpperArm_L",
+        "UpperArm_R"
+      ]
+    },
+    {
+      "name": "Hair_BackR_In",
+      "bones": [
+        "Hair_BackR_In_01",
+        "Hair_BackR_In_02",
+        "Hair_BackR_In_03",
+        "Hair_BackR_In_04",
+        "Hair_BackR_In_05",
+        "Hair_BackR_In_06",
+        "Hair_BackR_In_end"
+      ],
+      "includesTerminal": true,
+      "stiffness": 0.44,
+      "gravityPower": 0.18,
+      "dragForce": 0.3,
+      "hitRadius": 0.032,
+      "colliderGroups": [
+        "Head",
+        "Neck",
+        "Spine",
+        "Chest",
+        "UpperArm_L",
+        "UpperArm_R"
+      ]
+    },
+    {
+      "name": "Hair_BackR_Mid",
+      "bones": [
+        "Hair_BackR_Mid_01",
+        "Hair_BackR_Mid_02",
+        "Hair_BackR_Mid_03",
+        "Hair_BackR_Mid_04",
+        "Hair_BackR_Mid_05",
+        "Hair_BackR_Mid_06",
+        "Hair_BackR_Mid_end"
+      ],
+      "includesTerminal": true,
+      "stiffness": 0.44,
+      "gravityPower": 0.18,
+      "dragForce": 0.3,
+      "hitRadius": 0.032,
+      "colliderGroups": [
+        "Head",
+        "Neck",
+        "Spine",
+        "Chest",
+        "UpperArm_L",
+        "UpperArm_R"
+      ]
+    },
+    {
+      "name": "Hair_BackR_Out",
+      "bones": [
+        "Hair_BackR_Out_01",
+        "Hair_BackR_Out_02",
+        "Hair_BackR_Out_03",
+        "Hair_BackR_Out_04",
+        "Hair_BackR_Out_05",
+        "Hair_BackR_Out_06",
+        "Hair_BackR_Out_end"
+      ],
+      "includesTerminal": true,
+      "stiffness": 0.48,
+      "gravityPower": 0.18,
+      "dragForce": 0.3,
+      "hitRadius": 0.032,
+      "colliderGroups": [
+        "Head",
+        "Neck",
+        "Spine",
+        "Chest",
+        "UpperArm_L",
+        "UpperArm_R"
+      ]
+    },
+    {
+      "name": "Acc_EarL",
+      "bones": [
+        "Acc_EarL_01",
+        "Acc_EarL_02",
+        "Acc_EarL_03",
+        "Acc_EarL_end"
+      ],
+      "includesTerminal": true,
+      "stiffness": 0.72,
+      "gravityPower": 0.05,
+      "dragForce": 0.38,
+      "hitRadius": 0.018,
+      "colliderGroups": [
+        "Head"
+      ]
+    },
+    {
+      "name": "Acc_EarR",
+      "bones": [
+        "Acc_EarR_01",
+        "Acc_EarR_02",
+        "Acc_EarR_03",
+        "Acc_EarR_end"
+      ],
+      "includesTerminal": true,
+      "stiffness": 0.72,
+      "gravityPower": 0.05,
+      "dragForce": 0.38,
+      "hitRadius": 0.018,
+      "colliderGroups": [
+        "Head"
+      ]
+    },
+    {
+      "name": "Acc_RibbonL",
+      "bones": [
+        "Acc_RibbonL_01",
+        "Acc_RibbonL_02",
+        "Acc_RibbonL_03",
+        "Acc_RibbonL_04",
+        "Acc_RibbonL_end"
+      ],
+      "includesTerminal": true,
+      "stiffness": 0.42,
+      "gravityPower": 0.16,
+      "dragForce": 0.34,
+      "hitRadius": 0.015,
+      "colliderGroups": [
+        "Head",
+        "Neck",
+        "Spine",
+        "Chest",
+        "UpperArm_L",
+        "UpperArm_R"
+      ]
+    },
+    {
+      "name": "Acc_RibbonR",
+      "bones": [
+        "Acc_RibbonR_01",
+        "Acc_RibbonR_02",
+        "Acc_RibbonR_03",
+        "Acc_RibbonR_04",
+        "Acc_RibbonR_end"
+      ],
+      "includesTerminal": true,
+      "stiffness": 0.42,
+      "gravityPower": 0.16,
+      "dragForce": 0.34,
+      "hitRadius": 0.015,
+      "colliderGroups": [
+        "Head",
+        "Neck",
+        "Spine",
+        "Chest",
+        "UpperArm_L",
+        "UpperArm_R"
+      ]
+    }
+  ],
+  "targets": [
+    {
+      "mesh": "Hair_Crown_UnderCap",
+      "source": "hair",
+      "mode": "fixed",
+      "reason": "内层头皮遮盖帽，固定在 cf_j_head 上防止去头饰后露头皮"
+    },
+    {
+      "mesh": "Hair_Front",
+      "source": "hair",
+      "mode": "spring",
+      "chains": [
+        "Hair_ChestL",
+        "Hair_ChestR",
+        "Hair_BangL",
+        "Hair_BangR"
+      ]
+    },
+    {
+      "mesh": "Hair_Side_L",
+      "source": "hair",
+      "mode": "spring",
+      "chains": [
+        "Hair_SideL"
+      ]
+    },
+    {
+      "mesh": "Hair_Side_R",
+      "source": "hair",
+      "mode": "spring",
+      "chains": [
+        "Hair_SideR"
+      ]
+    },
+    {
+      "mesh": "Hair_Back_L",
+      "source": "hair",
+      "mode": "spring",
+      "chains": [
+        "Hair_BackL_In",
+        "Hair_BackL_Mid",
+        "Hair_BackL_Out"
+      ]
+    },
+    {
+      "mesh": "Hair_Back_R",
+      "source": "hair",
+      "mode": "spring",
+      "chains": [
+        "Hair_BackR_In",
+        "Hair_BackR_Mid",
+        "Hair_BackR_Out"
+      ]
+    },
+    {
+      "mesh": "Acc_MaidHeaddress",
+      "source": "accessory",
+      "mode": "fixed",
+      "reason": "从 tripo_part_0 独立拆出的女仆头饰，刚性跟随 cf_j_head，默认可见"
+    },
+    {
+      "mesh": "Acc_Ear_L",
+      "source": "accessory",
+      "mode": "spring",
+      "chains": [
+        "Acc_EarL"
+      ]
+    },
+    {
+      "mesh": "Acc_Ear_R",
+      "source": "accessory",
+      "mode": "spring",
+      "chains": [
+        "Acc_EarR"
+      ]
+    },
+    {
+      "mesh": "Acc_Ribbon_L",
+      "source": "accessory",
+      "mode": "spring",
+      "chains": [
+        "Acc_RibbonL"
+      ]
+    },
+    {
+      "mesh": "Acc_Ribbon_R",
+      "source": "accessory",
+      "mode": "spring",
+      "chains": [
+        "Acc_RibbonR"
+      ]
+    }
+  ]
+}

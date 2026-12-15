@@ -1,0 +1,804 @@
+{
+  "version": "v19_pure_kks_plus_crown_morph_original_style_textures",
+  "zero_vertex_warp": true,
+  "full_body_untouched": true,
+  "faceValues": [
+    0.3198,
+    0.9985,
+    0.2702,
+    0.6834,
+    0.1482,
+    0.5823,
+    0.286,
+    0.3295,
+    0.2775,
+    0.685,
+    0.4,
+    0.4952,
+    0.8096,
+    0.6103,
+    0.958,
+    0.1305,
+    0.394,
+    0.0444,
+    0.3529,
+    0.0019,
+    0.993,
+    0.4595,
+    0.5397,
+    0.6221,
+    0.0,
+    0.0376,
+    0.005,
+    0.2078,
+    0.0399,
+    0.459,
+    0.5595,
+    0.6848,
+    0.2254,
+    0.533,
+    0.08,
+    0.4146,
+    0.0001,
+    0.0752,
+    0.6742,
+    0.15,
+    0.991,
+    0.4934,
+    0.0968,
+    0.8237,
+    0.0357,
+    0.5405,
+    1.0,
+    0.6268,
+    0.4947,
+    0.5672,
+    0.0,
+    0.0237
+  ],
+  "named_faceValues": [
+    {
+      "index": 0,
+      "label": "脸宽",
+      "value": 0.3198
+    },
+    {
+      "index": 1,
+      "label": "上脸前后",
+      "value": 0.9985
+    },
+    {
+      "index": 2,
+      "label": "上脸上下",
+      "value": 0.2702
+    },
+    {
+      "index": 3,
+      "label": "上脸大小",
+      "value": 0.6834
+    },
+    {
+      "index": 4,
+      "label": "下脸前后",
+      "value": 0.1482
+    },
+    {
+      "index": 5,
+      "label": "下脸宽度",
+      "value": 0.5823
+    },
+    {
+      "index": 6,
+      "label": "下巴上下",
+      "value": 0.286
+    },
+    {
+      "index": 7,
+      "label": "下巴深度",
+      "value": 0.3295
+    },
+    {
+      "index": 8,
+      "label": "下巴位置",
+      "value": 0.2775
+    },
+    {
+      "index": 9,
+      "label": "下巴宽度",
+      "value": 0.685
+    },
+    {
+      "index": 10,
+      "label": "下巴前后",
+      "value": 0.4
+    },
+    {
+      "index": 11,
+      "label": "下巴尖上下",
+      "value": 0.4952
+    },
+    {
+      "index": 12,
+      "label": "下巴尖前后",
+      "value": 0.8096
+    },
+    {
+      "index": 13,
+      "label": "下巴尖宽度",
+      "value": 0.6103
+    },
+    {
+      "index": 14,
+      "label": "颧骨宽度",
+      "value": 0.958
+    },
+    {
+      "index": 15,
+      "label": "颧骨前后",
+      "value": 0.1305
+    },
+    {
+      "index": 16,
+      "label": "脸颊宽度",
+      "value": 0.394
+    },
+    {
+      "index": 17,
+      "label": "脸颊前后",
+      "value": 0.0444
+    },
+    {
+      "index": 18,
+      "label": "脸颊上下",
+      "value": 0.3529
+    },
+    {
+      "index": 19,
+      "label": "眉毛上下",
+      "value": 0.0019
+    },
+    {
+      "index": 20,
+      "label": "眉毛横位置",
+      "value": 0.993
+    },
+    {
+      "index": 21,
+      "label": "眉毛角度",
+      "value": 0.4595
+    },
+    {
+      "index": 22,
+      "label": "眉毛内侧",
+      "value": 0.5397
+    },
+    {
+      "index": 23,
+      "label": "眉毛外侧",
+      "value": 0.6221
+    },
+    {
+      "index": 24,
+      "label": "上眼皮1",
+      "value": 0.0
+    },
+    {
+      "index": 25,
+      "label": "上眼皮2",
+      "value": 0.0376
+    },
+    {
+      "index": 26,
+      "label": "上眼皮3",
+      "value": 0.005
+    },
+    {
+      "index": 27,
+      "label": "下眼皮1",
+      "value": 0.2078
+    },
+    {
+      "index": 28,
+      "label": "下眼皮2",
+      "value": 0.0399
+    },
+    {
+      "index": 29,
+      "label": "下眼皮3",
+      "value": 0.459
+    },
+    {
+      "index": 30,
+      "label": "眼睛上下",
+      "value": 0.5595
+    },
+    {
+      "index": 31,
+      "label": "眼睛间距",
+      "value": 0.6848
+    },
+    {
+      "index": 32,
+      "label": "眼睛前后",
+      "value": 0.2254
+    },
+    {
+      "index": 33,
+      "label": "眼睛角度",
+      "value": 0.533
+    },
+    {
+      "index": 34,
+      "label": "眼睛高度",
+      "value": 0.08
+    },
+    {
+      "index": 35,
+      "label": "眼睛宽度",
+      "value": 0.4146
+    },
+    {
+      "index": 36,
+      "label": "内眼角位置",
+      "value": 0.0001
+    },
+    {
+      "index": 37,
+      "label": "外眼角上下",
+      "value": 0.0752
+    },
+    {
+      "index": 38,
+      "label": "鼻尖高度",
+      "value": 0.6742
+    },
+    {
+      "index": 39,
+      "label": "鼻子上下",
+      "value": 0.15
+    },
+    {
+      "index": 40,
+      "label": "鼻梁高度",
+      "value": 0.991
+    },
+    {
+      "index": 41,
+      "label": "嘴巴上下",
+      "value": 0.4934
+    },
+    {
+      "index": 42,
+      "label": "嘴巴宽度",
+      "value": 0.0968
+    },
+    {
+      "index": 43,
+      "label": "嘴巴前后",
+      "value": 0.8237
+    },
+    {
+      "index": 44,
+      "label": "上唇形状",
+      "value": 0.0357
+    },
+    {
+      "index": 45,
+      "label": "下唇形状",
+      "value": 0.5405
+    },
+    {
+      "index": 46,
+      "label": "嘴角",
+      "value": 1.0
+    },
+    {
+      "index": 47,
+      "label": "耳朵大小",
+      "value": 0.6268
+    },
+    {
+      "index": 48,
+      "label": "耳朵Y角度",
+      "value": 0.4947
+    },
+    {
+      "index": 49,
+      "label": "耳朵Z角度",
+      "value": 0.5672
+    },
+    {
+      "index": 50,
+      "label": "上耳形状",
+      "value": 0.0
+    },
+    {
+      "index": 51,
+      "label": "下耳形状",
+      "value": 0.0237
+    }
+  ],
+  "abmx": {
+    "cf_J_FaceBase": {
+      "scale": [
+        0.86148,
+        0.97736,
+        1.02978
+      ],
+      "pos": [
+        0,
+        -0.01112,
+        0.00503
+      ],
+      "rot_x_deg": -5.994,
+      "length": 1.0
+    },
+    "cf_J_FaceUp_ty": {
+      "scale": [
+        0.97161,
+        1.02583,
+        0.97891
+      ],
+      "pos": [
+        0,
+        -0.00671,
+        -0.00282
+      ],
+      "length": 1.0
+    },
+    "cf_J_FaceUp_tz": {
+      "scale": [
+        0.9388,
+        1.0,
+        1.0
+      ],
+      "pos": [
+        0,
+        0,
+        0
+      ],
+      "length": 1.0
+    },
+    "cf_J_Eye_tz": {
+      "scale": [
+        1,
+        1,
+        1
+      ],
+      "pos": [
+        0,
+        -0.00221,
+        -0.00171
+      ],
+      "length": 1.0
+    },
+    "cf_J_Eye_rz_L": {
+      "scale": [
+        1.08308,
+        0.86,
+        1.0
+      ],
+      "pos": [
+        -0.00419,
+        -0.00705,
+        -0.00413
+      ],
+      "length": 1.0
+    },
+    "cf_J_Eye_rz_R": {
+      "scale": [
+        1.08308,
+        0.86,
+        1.0
+      ],
+      "pos": [
+        0.00419,
+        -0.00705,
+        -0.00413
+      ],
+      "length": 1.0
+    },
+    "cf_J_hitomi_tx_L": {
+      "scale": [
+        1,
+        1,
+        1
+      ],
+      "pos": [
+        0.00343,
+        0.0002,
+        0
+      ],
+      "length": 1.0
+    },
+    "cf_J_hitomi_tx_R": {
+      "scale": [
+        1,
+        1,
+        1
+      ],
+      "pos": [
+        -0.00343,
+        0.0002,
+        0
+      ],
+      "length": 1.0
+    },
+    "cf_J_Mayu_L": {
+      "scale": [
+        1,
+        1,
+        1
+      ],
+      "pos": [
+        -0.00986,
+        -0.00263,
+        0
+      ],
+      "length": 1.0
+    },
+    "cf_J_Mayu_R": {
+      "scale": [
+        1,
+        1,
+        1
+      ],
+      "pos": [
+        0.00986,
+        -0.00263,
+        0
+      ],
+      "length": 1.0
+    },
+    "cf_J_MouthBase_ty": {
+      "scale": [
+        1,
+        1,
+        1
+      ],
+      "pos": [
+        0,
+        -0.00497,
+        0.00324
+      ],
+      "length": 1.0
+    },
+    "cf_J_NoseBase_rx": {
+      "scale": [
+        1,
+        1,
+        1
+      ],
+      "pos": [
+        0,
+        -0.01257,
+        0.0062
+      ],
+      "length": 1.0
+    },
+    "cf_J_EarBase_ry_L": {
+      "scale": [
+        0.9593,
+        0.9012,
+        1.15282
+      ],
+      "pos": [
+        0,
+        0.00457,
+        -0.01414
+      ],
+      "length": 1.0
+    },
+    "cf_J_EarBase_ry_R": {
+      "scale": [
+        0.9593,
+        0.9012,
+        1.15282
+      ],
+      "pos": [
+        0,
+        0.00457,
+        -0.01414
+      ],
+      "length": 1.0
+    },
+    "cf_J_Chin_Base": {
+      "scale": [
+        1.0,
+        1,
+        1
+      ],
+      "pos": [
+        0,
+        0.0049,
+        0
+      ],
+      "length": 1.0
+    },
+    "cf_J_CheekUp_s_L": {
+      "scale": [
+        0.99939,
+        1,
+        1.001
+      ],
+      "pos": [
+        0,
+        0,
+        0
+      ],
+      "length": 1.0
+    },
+    "cf_J_CheekUp_s_R": {
+      "scale": [
+        0.99939,
+        1,
+        1.001
+      ],
+      "pos": [
+        0,
+        0,
+        0
+      ],
+      "length": 1.0
+    },
+    "cf_J_CheekUp2_L": {
+      "scale": [
+        1.00067,
+        1,
+        1
+      ],
+      "pos": [
+        0,
+        0,
+        0
+      ],
+      "length": 1.0
+    },
+    "cf_J_CheekUp2_R": {
+      "scale": [
+        1.00067,
+        1,
+        1
+      ],
+      "pos": [
+        0,
+        0,
+        0
+      ],
+      "length": 1.0
+    },
+    "cf_J_CheekLow_s_L": {
+      "scale": [
+        1.00069,
+        1,
+        1
+      ],
+      "pos": [
+        0,
+        0,
+        0
+      ],
+      "length": 1.0
+    },
+    "cf_J_CheekLow_s_R": {
+      "scale": [
+        1.00069,
+        1,
+        1
+      ],
+      "pos": [
+        0,
+        0,
+        0
+      ],
+      "length": 1.0
+    },
+    "cf_J_FaceLow_sx": {
+      "scale": [
+        0.99966,
+        1,
+        1
+      ],
+      "pos": [
+        0,
+        0,
+        0
+      ],
+      "length": 1.0
+    },
+    "cf_J_Chin_s": {
+      "scale": [
+        0.99922,
+        1,
+        0.99957
+      ],
+      "pos": [
+        0,
+        0,
+        0
+      ],
+      "length": 1.0
+    },
+    "cf_J_ChinLow": {
+      "scale": [
+        0.99945,
+        1,
+        1
+      ],
+      "pos": [
+        0,
+        0,
+        0
+      ],
+      "length": 1.0
+    },
+    "cf_J_ChinTip_Base": {
+      "scale": [
+        0.99999,
+        1,
+        1
+      ],
+      "pos": [
+        0,
+        0,
+        0
+      ],
+      "length": 1.0
+    }
+  },
+  "abmx_vec": [
+    0.861479,
+    0.977361,
+    1.029776,
+    -5.994393,
+    -0.011115,
+    0.005025,
+    0.971611,
+    1.025829,
+    0.978912,
+    -0.006708,
+    -0.002822,
+    0.938797,
+    -0.002214,
+    -0.001707,
+    1.083083,
+    0.86,
+    0.004186,
+    -0.007051,
+    -0.00413,
+    0.00343,
+    0.000204,
+    -0.009858,
+    -0.002629,
+    -0.004965,
+    0.003244,
+    -0.012575,
+    0.006199,
+    0.004567,
+    -0.014139,
+    0.959301,
+    0.901195,
+    1.152821,
+    0.004897,
+    0.999388,
+    1.00067,
+    1.000687,
+    0.999656,
+    0.999224,
+    0.999446,
+    1.0,
+    0.999994,
+    1.000997,
+    0.999567
+  ],
+  "abmx_names": [
+    "face_sx",
+    "face_sy",
+    "face_sz",
+    "face_pitch",
+    "face_py",
+    "face_pz",
+    "up_sx",
+    "up_sy",
+    "up_sz",
+    "up_py",
+    "up_pz",
+    "uptz_sx",
+    "eyetz_py",
+    "eyetz_pz",
+    "eye_sx",
+    "eye_sy",
+    "eye_tx",
+    "eye_ty",
+    "eye_tz",
+    "hitomi_tx",
+    "hitomi_ty",
+    "mayu_tx",
+    "mayu_py",
+    "mouth_py",
+    "mouth_pz",
+    "nose_py",
+    "nose_pz",
+    "ear_py",
+    "ear_pz",
+    "ear_sx",
+    "ear_sy",
+    "ear_sz",
+    "chin_py",
+    "cheekup_sx",
+    "cheekup2_sx",
+    "cheeklow_sx",
+    "facelow_sx",
+    "chin_sx",
+    "chinlow_sx",
+    "chinbase_sx",
+    "chintip_sx",
+    "cheekup_sz",
+    "chin_sz"
+  ],
+  "bald_overlay_camera": {
+    "ppm_orig": 3559.4044,
+    "crop_box": [
+      788,
+      80,
+      1888,
+      1180
+    ],
+    "ortho_scale_m": 0.30904,
+    "center_x_m": -0.000241,
+    "center_z_m": 1.589159,
+    "ref_xc_orig": 1338.859,
+    "crop_cy_orig": 630.0
+  },
+  "side_overlay_camera": {
+    "ortho_scale_m": 0.30904,
+    "center_y_m": 0.001752,
+    "center_z_m": 1.589159,
+    "cx_s": 698.25,
+    "cy_s": 721.505,
+    "scale_s2out": 0.842201,
+    "ppm_out_1100": 3559.4044
+  },
+  "metrics": {
+    "front_sil_mean_err_px": 5.76,
+    "front_sil_max_err_px": 14.49,
+    "ear_outer_mean_err_px": 2.47,
+    "eye_yt_mean_err_px": 1.53,
+    "eye_yb_mean_err_px": 2.06,
+    "brow_mean_err_px": 1.03,
+    "mouth_mean_err_px": 1.44,
+    "side_front_mean_err_mm": 3.57,
+    "side_front_max_err_mm": 14.67,
+    "y_crown_diff_px": 19.0,
+    "y_chin_diff_px": -0.06,
+    "ear_top_diff_px": 2.29,
+    "ear_bot_diff_px": 3.51,
+    "iris_cx_diff_px": -0.0,
+    "iris_cy_diff_px": -0.01,
+    "neck_seam_max_drift_mm": 0.2347
+  },
+  "shape_keys_preserved": {
+    "o_head": 79,
+    "o_eyeline_up": 26,
+    "o_eyeline_low": 26,
+    "o_eyebrow": 33,
+    "o_iris_L": 0,
+    "o_iris_R": 0,
+    "o_sclera_L": 25,
+    "o_sclera_R": 25,
+    "o_noseline": 60
+  },
+  "elapsed_sec": 59.66,
+  "crown_morph_field": {
+    "note": "smooth radial contour-remap + crown lift applied to Basis and all native expression keys",
+    "war_params": [
+      0.005263402726672446,
+      1.6990296924281039,
+      1.7081607321363055,
+      0.8617634548352185,
+      1.550061634206515,
+      1.5810268448200684,
+      0.5551081463543339
+    ]
+  }
+}

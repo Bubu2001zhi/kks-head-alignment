@@ -1,0 +1,4 @@
+numpy>=1.26
+scipy>=1.11
+Pillow>=10.0
+# Blender-side scripts need Blender 5.3 with `bpy` (not installable from PyPI here)
