@@ -136,6 +136,13 @@ Unity.exe -batchmode -quit -projectPath "<SOMNIA_PROJECT>" `
 
 | 文件 | 内容 |
 |---|---|
+| `docs/images/00_pipeline_overview.png` | 全流程示意（ComfyUI → 全身建模 → KKS → 双端） |
+| `docs/images/32_liangzai_blender_front.png` | Blender 工作台 R5.1 全身 T-pose |
+| `docs/images/33_liangzai_action_frame.png` | Blender 动作演示第 60 帧 |
+| `docs/images/31_kks_card_nagato.png` | KKS 人物卡（长门 牵心结缘） |
+| `docs/images/26_kks_run_motion_sequence.png` | KKS 奔跑动作在 Unity Humanoid 中的 4 帧驱动 |
+| `docs/images/27_nagato_vrm_front.png` / `28_nagato_vrm_face.png` | 长门 VRM 审计渲染（正面 / 面部） |
+| `docs/images/29_nagato_somnia_front.png` / `30_nagato_somnia_bent.png` | 长门在 Somnia 中的正面与屈膝 |
 | `docs/images/20_liangzai_somnia_front.png` | Somnia 装配后正面 |
 | `docs/images/21_liangzai_somnia_34.png` | 3/4 侧视 |
 | `docs/images/22_liangzai_somnia_face.png` | 面部特写 |
@@ -143,3 +150,25 @@ Unity.exe -batchmode -quit -projectPath "<SOMNIA_PROJECT>" `
 | `docs/images/24_mateengine_fixed.png` | MateEngineX 桌宠实机截图（贴图修好后） |
 
 以上图片均为本地自渲或实机窗口截图，不含第三方素材。
+
+## 6. KKS 生态动作搬出到 Ha-Gemi 桌宠
+
+`mate_pet/export_kks_runs_fbx.py`（Blender 无头）把 KKS 的 `f_hasiru_00_00_01` / `f_hasiru_00_01_01`
+转成标准 Unity Humanoid T-pose + 动画 FBX（130 条曲线：RootT/Q + 28 条 Foot/Hand IK Goal + 95 肌肉 + 脚起点）。
+Unity 里编译为 14.67 s 循环动画 `KKS_Run01_Benpao1` / `KKS_Run02_Benpao2`，打包 `.unity3d` 放进
+`MateEngineX_Data/StreamingAssets/CustomDances/`。
+
+自改桌宠 Ha-Gemi 3D（基于 DesktopGeminiGirl v1.5.11）在 `Ha-Gemi-3D/README_3D_MOD.md` 里记录：
+3D 桌宠模式（MateEngineX 桥接）、VRM 1.0 五元音口型与音画同帧同步、Horon v3 长期记忆图谱；
+`models/` 放 `Nagato_Qianxin.me` / `Nagato_Qianxin.vrm` / `Gemini_Phase5_Final.vrm`；
+`custom_dances/` 放上面两个 KKS 动作包。
+
+验收记录 `diag_run_anim_v3.txt`：Avatar `valid=True human=True humanScale=0.8887`，
+两段奔跑 `isHuman=True, len=14.67s, FootIK=TRUE`，逐帧输出 hips/knee/foot/hand/head 坐标确认肢体确实在动。
+
+## 7. 环境变量补充
+
+```powershell
+$env:KKS_MOTIONS_JSON      = "X:\your\rig\kks_rig_and_motions.json"
+$env:MATE_UNITY_RUNFBX_DIR = "X:\your\MateUnity\Assets\RunFBX"
+```
