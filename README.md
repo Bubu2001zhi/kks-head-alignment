@@ -30,6 +30,17 @@ A script-driven pipeline that fits KKS native head meshes to a 2D reference imag
 
 ![v19 multiview](docs/images/12_bald_head_v19_multiview_and_expr.png)
 
+## 延伸流水线：全身女仆 R5.1 → VRM 桌宠 / Somnia Studio
+
+在同一套 KKS 原生骨骼与形态键模型上继续做了两条运行时输出，详见 `docs/liangzai_pipeline.md`：
+
+- **VRM 1.0 导出修复**（`vrm/export_vrm_fixed.py`）：修复"MToon 启用后才扫贴图"导致的贴图丢失（灰白模型），以及继承自 Principled 的 Emission 导致的发白眼睛；导出 20 图 / 52 人形骨 / 13 表情 / 27 弹簧链的 VRM，可在 Ha-Gemi 桌宠（MateEngineX）中正常显示。
+- **Somnia Studio KK mod 移植**（`somnia/export_liangzai_parts.py` + `LiangzaiModBuilder.cs` + `LiangzaiCardAssembler.cs`）：从 `.blend` 导出 8 个部件（外套裙装、前后发、白丝袜、兽耳、头饰、发带、尾巴）的网格/权重/贴图，Unity Editor 批处理打包为 `.zipu6`，通过 `KKModRegistry` 注册并在 `KKStudioFemale` 场景装配渲染。
+
+![Somnia front](docs/images/20_liangzai_somnia_front.png)
+
+![MateEngine fixed](docs/images/24_mateengine_fixed.png)
+
 ## 技术栈
 
 - Python 3.12：`numpy`、`scipy`（样条/优化/最小二乘）、`Pillow`（轮廓提取与贴图）
@@ -42,6 +53,8 @@ A script-driven pipeline that fits KKS native head meshes to a 2D reference imag
 pipeline/   主流程脚本（见下方执行顺序）
 data/       v19 参数快照（去敏）与头发弹簧物理配置
 docs/images/ 自渲染验收图 + 终端核验截图
+vrm/        VRM 导出修复脚本（环境变量取路径）
+somnia/     Somnia Studio KK mod 导出与 Unity Editor 构建/装配脚本
 ```
 
 主要脚本：
@@ -78,6 +91,7 @@ Blender 部分需要 Blender 5.3，且脚本会从 `%APPDATA%\Blender Foundation
 
 - 不含角色模型资产（`.blend` / `.fbx` / `.glb`）、参考人设图、材质包。
 - 参数 JSON 与脚本均已去敏：无本机绝对路径、无用户名、无邮箱、无 token。
+- `vrm/` 与 `somnia/` 脚本路径统一走环境变量占位（见 `docs/liangzai_pipeline.md`）。
 - 图例为自渲染验收图。
 
 ## 许可
