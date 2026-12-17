@@ -1,6 +1,6 @@
-# 靓仔女仆 R5.1 → VRM 桌宠 / Somnia Studio 移植记录
+# 靓仔女仆 R5.1 → VRM 桌宠 / Somnia 借鉴验证记录
 
-本目录保存 2D 参考图 → Blender 全身女仆模型 → 两个运行时（Ha-Gemi / MateEngineX 桌宠、Somnia Studio KK 角色）的导出与移植脚本，以及实际验证证据。
+本目录保存 2D 参考图 → Blender 全身女仆模型 → 桌宠（Ha-Gemi / MateEngineX）的导出与移植脚本，以及实际验证证据。Somnia Studio 在本流程里只作**借鉴验证**：方便从 KKS 调用资源、做骨架映射以及扒动作。
 
 ## 1. 资产链路
 
@@ -49,7 +49,9 @@ Blender 5.3 全身女仆模型 靓仔女仆_R5.1.blend
   头发香槟金、眼睛蓝灰、外套深灰、围裙白色，颜色正常（仍有 VRM 侧的 `KHR_materials_unlit` 标记，
   MateEngineX 按 unlit 渲染所以没有高光/阴影，但贴图正确、不再灰白）。
 
-## 3. Somnia Studio (KK 类型) mod 移植
+## 3. Somnia Studio (KK 类型) 借鉴验证
+
+> Somnia Studio 是别人做的开源 Unity 工程，这里只用它验证"从 KKS 调用资源、骨架映射、扒动作"是否可行，不是最终交付目标。
 
 ### 3.1 导出：`somnia/export_liangzai_parts.py`
 
