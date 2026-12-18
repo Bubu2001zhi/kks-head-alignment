@@ -19,6 +19,8 @@ Blender 5.3 全身建模（靓仔女仆_R5.1：53 网格 / 441 骨骼 / 51 材�
 
 ![pipeline overview](docs/images/00_pipeline_overview.png)
 
+> 每一步的工具、算法与验证方法见 [`docs/workflow.md`](docs/workflow.md)。
+
 ## 流水线步骤与对应证据
 
 > **当前状态**：整条链跑通、效果最好的是**长门（Nagato）**——KKS 角色卡、VRM 导出、Somnia 骨架映射验证、KKS 奔跑动作搬进 MateEngineX 都已完成实机/渲染验证。**靓仔女仆 R5.1 仍处于修模型阶段**（衣服贴合、头发/裙摆物理、脸与 KKS 头模合一等细节还在迭代），已完成的只是它的全身建模与两条导出链路打通。
@@ -96,12 +98,13 @@ Somnia Studio（开源 Unity 工程）在本流程里主要起**借鉴作用**�
 ## 目录
 
 ```
-pipeline/   头部对齐主流程脚本（见下方执行顺序）
+pipeline/   头部对齐主流程脚本（轮廓真值提取、滑块+骨骼求解、形变场、正交反烘、导出）
+blender/    R5 / R5.1 全身模型 Blender 脚本（服装贴合、IK 匹配、动作、穿模检测、权重检查）
 data/       v19 参数快照（去敏）与头发弹簧物理配置
-docs/images/ 自渲染验收图 + 终端核验截图
+docs/       流程说明（workflow.md）与证据图（images/）
 vrm/        VRM 导出修复脚本（环境变量取路径）
 somnia/     借鉴 Somnia 验证骨架映射/资源调用的导出与构建脚本
-mate_pet/   KKS 动作 → Unity Humanoid FBX 搬出脚本
+mate_pet/   KKS 动作 → Unity Humanoid FBX 搬出脚本 + Ha-Gemi 桥接源码
 ```
 
 主要脚本：
@@ -124,6 +127,7 @@ $env:KKS_MODEL_DIR   = "X:\your\model\output"     # 放 .blend / 参数 JSON / e
 $env:KKS_REF_DIR     = "X:\your\refs"             # 参考图
 $env:CHARAKURU_WORK  = "X:\your\charakuru\work"   # Charakuru 的 work 目录（中间 .npz）
 $env:PYTHON_EXE      = "C:\Path\To\Python312\python.exe"  # 可选，驱动脚本用
+$env:STOCKING_PIPELINE_BLEND = "X:\your\render\stocking_pipeline.blend"  # R5 silk.py 引用的丝袜材质管线
 ```
 
 Python 依赖：
